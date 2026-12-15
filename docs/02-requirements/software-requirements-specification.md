@@ -1589,8 +1589,6 @@ Additional rules:
 
 ### 6.5 Consolidated business rules
 
-## 10. Consolidated Business Rules
-
 | ID | Business rule |
 |---|---|
 | BR-01 | Administrators register student accounts; students do not self-register in the MVP. |
@@ -2453,11 +2451,9 @@ A person may hold multiple internal roles on one account; the roles remain disti
 
 The approved catalogue contains 45 use cases, UC-001 through UC-045. The complete catalogue and detailed flows are maintained in `use-case-model.md`. The catalogue is reproduced here for navigation.
 
-## 5. Use Case Catalogue
-
 The catalogue groups the use cases by functional area. A use case may cover more than one related functional requirement; the traceability matrix identifies the mapping.
 
-### 5.1 Accounts, identity and access
+### 8.2.1 Accounts, identity and access
 
 | Use Case ID | Use case | Primary actor(s) | Goal |
 |---|---|---|---|
@@ -2472,7 +2468,7 @@ The catalogue groups the use cases by functional area. A use case may cover more
 | UC-009 | Manage active roles and sessions | Multi-role user; all signed-in users | Select/switch an assigned active role and manage permitted sessions. |
 | UC-010 | Review security event notification | Student; Teacher; Academy Administrator; Platform Administrator; Email Delivery Service | Receive relevant account/security notifications. |
 
-### 5.2 Student, course and enrolment administration
+### 8.2.2 Student, course and enrolment administration
 
 | Use Case ID | Use case | Primary actor(s) | Goal |
 |---|---|---|---|
@@ -2485,7 +2481,7 @@ The catalogue groups the use cases by functional area. A use case may cover more
 | UC-017 | Manage enrolment lifecycle | Academy Administrator | Activate, archive, suspend, reactivate, complete, reopen or remove an enrolment according to the defined rules. |
 | UC-018 | View own courses and enrolment history | Student | View currently accessible courses and permitted historical enrolment information. |
 
-### 5.3 Learning content
+### 8.2.3 Learning content
 
 | Use Case ID | Use case | Primary actor(s) | Goal |
 |---|---|---|---|
@@ -2494,7 +2490,7 @@ The catalogue groups the use cases by functional area. A use case may cover more
 | UC-021 | Access lesson and learning resources | Student; YouTube Video Service | View published content and play embedded video where available. |
 | UC-022 | Record lesson completion | Student | Mark an available lesson as completed and view learning progress. |
 
-### 5.4 Assessments, submissions and grading
+### 8.2.4 Assessments, submissions and grading
 
 | Use Case ID | Use case | Primary actor(s) | Goal |
 |---|---|---|---|
@@ -2509,7 +2505,7 @@ The catalogue groups the use cases by functional area. A use case may cover more
 | UC-031 | Release results and feedback | Teacher; Academy Administrator; Student | Release marks and private feedback and allow the student to view them. |
 | UC-032 | Calculate assessment and course results | LMS (system behaviour initiated by assessment activity) | Calculate totals and course results under configured rules. This is system behaviour, not a human actor. |
 
-### 5.5 Progress, support, attendance and communication
+### 8.2.5 Progress, support, attendance and communication
 
 | Use Case ID | Use case | Primary actor(s) | Goal |
 |---|---|---|---|
@@ -2520,7 +2516,7 @@ The catalogue groups the use cases by functional area. A use case may cover more
 | UC-037 | Manage notifications | Student; Teacher; Academy Administrator; Email Delivery Service | Deliver in-platform/email notifications and manage permitted preferences. |
 | UC-038 | Share authorised report externally | Academy Administrator; authorised Teacher | Share an approved report with a verified parent/guardian using an approved channel, where policy permits. This is not a parent portal use case. |
 
-### 5.6 Reporting, imports, audit and operations
+### 8.2.6 Reporting, imports, audit and operations
 
 | Use Case ID | Use case | Primary actor(s) | Goal |
 |---|---|---|---|
@@ -2537,8 +2533,6 @@ The catalogue groups the use cases by functional area. A use case may cover more
 The project has 84 user stories, US-001 through US-084. The user-story document was approved by the Project Owner on 15 December 2026. The stories describe user outcomes and acceptance criteria; the FR catalogue remains the controlling source for detailed normative system behaviour.
 
 ### 8.4 Functional requirement to use-case traceability
-
-## 11. Functional Requirement Traceability
 
 The matrix maps every functional requirement to one or more use cases. Where a requirement describes a cross-cutting control, it is mapped to the relevant use-case family rather than represented as a standalone user goal.
 
@@ -2647,8 +2641,6 @@ The matrix maps every functional requirement to one or more use cases. Where a r
 | FR-101 | UC-030 |
 
 ### 8.5 Functional requirement to user-story traceability
-
-## 6. Functional Requirement Traceability
 
 The following matrix links each functional requirement to one or more user stories. The functional requirements remain authoritative; where a requirement has more detailed criteria than its story, those criteria must also be included in design and testing.
 
@@ -2808,11 +2800,9 @@ These are requirements targets, not claims of current system performance. The te
 
 The following matters remain open. They are not silently decided by this SRS. Affected features must be configured, limited or deferred until the relevant decision is approved.
 
-## 11. Remaining Open Questions and Decisions
-
 The following matters remain unresolved or require validation. Decisions already confirmed during discovery have been removed from this list.
 
-### 11.1 Academic and assessment policy
+### 10.1 Academic and assessment policy
 
 - What are the Academy-approved pass thresholds, if any, for internal supplementary assessment reporting?
 - What assessment weighting rules should apply to each subject/course?
@@ -2822,7 +2812,7 @@ The following matters remain unresolved or require validation. Decisions already
 - Should a Late attendance status be added to Present, Absent and Excused?
 - What types of learning sessions will be recorded given the primarily asynchronous delivery model?
 
-### 11.2 Data governance and legal validation
+### 10.2 Data governance and legal validation
 
 - What exact personal-information retention periods apply to student profiles, academic records, submissions, audit records and removed enrolments?
 - What consent and guardian-authorisation processes are legally and operationally required for learners who are minors?
@@ -2831,7 +2821,7 @@ The following matters remain unresolved or require validation. Decisions already
 - Which information may be shared with parents or guardians, by whom and through which approved channels?
 - What identity-verification procedure should be used for administrator-assisted student account recovery?
 
-### 11.3 File and operational limits
+### 10.3 File and operational limits
 
 - What maximum file sizes and file counts should apply to learning-resource uploads and assignment submissions?
 - Which file types should be allowed or prohibited?
@@ -2839,7 +2829,7 @@ The following matters remain unresolved or require validation. Decisions already
 - What incident response and resolution targets should apply to Critical, High, Medium and Low incidents?
 - Which email events should be enabled by default, and which teacher notifications are necessary?
 
-### 11.4 Technical and delivery decisions
+### 10.4 Technical and delivery decisions
 
 - Which technology stack best meets the validated requirements and the developer's learning objectives?
 - Which hosting, database, cloud-storage and email providers should be selected?
@@ -2849,7 +2839,7 @@ The following matters remain unresolved or require validation. Decisions already
 
 These questions must be resolved or explicitly accepted as documented assumptions before the relevant requirements are baselined or production policies are implemented.
 
-### 10.1 Additional clarification and traceability observations
+### 10.5 Additional clarification and traceability observations
 
 1. **FR-095 audit traceability:** FR-095 is cross-cutting. The current approved use-case traceability table explicitly maps it to UC-001–UC-030 and UC-041–UC-045. During RTM/test planning, confirm whether audit-relevant actions in UC-031–UC-040 also need explicit mapping. This is a traceability clarification, not a change to FR-095.
 2. **Report sharing and parent portal:** FR-091 and UC-038 permit only staff-initiated sharing of an authorised report with a verified parent/guardian through an approved channel where policy permits. They do not create a parent account or portal. The sharing policy must be approved before production use.
