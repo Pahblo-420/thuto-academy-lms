@@ -5,8 +5,8 @@
 - **Project:** Thuto Academy of Excellence Learning Management System (LMS)
 - **Document:** Use Case Model
 - **Document path:** `docs/02-requirements/use-case-model.md`
-- **Version:** 0.1
-- **Status:** Proposed — pending Project Owner review and approval
+- **Version:** 1.0
+- **Status:** Approved by Project Owner
 - **Date:** 15 December 2026
 - **Source documents:**
   - `requirements-discovery.md`
@@ -1205,7 +1205,7 @@ The Project Owner should use this checklist when reviewing the model:
 
 ## 14. Review and Approval
 
-**Current status:** Proposed — pending Project Owner review and approval.
+**Current status:** Approved by the Project Owner on 15 December 2026.
 
 The Project Owner is the final decision-maker for this project. The user is the sole real-world project owner and stakeholder. Simulated perspectives (Student, Teacher, Academy Administrator, Platform Administrator and Data Protection Officer perspective) may be used to test completeness and identify risks; they do not represent additional real-world project owners or stakeholders.
 
@@ -1213,15 +1213,16 @@ Approval of this document confirms that the actors, system boundary, use cases, 
 
 | Review item | Status |
 |---|---|
-| Project Owner review | Pending |
-| Actor model approval | Pending |
-| Use-case catalogue approval | Pending |
-| UML diagram approval | Pending |
-| Detailed use-case specifications approval | Pending |
-| Requirements traceability review | Pending |
+| Project Owner review | Approved — 15 December 2026 |
+| Actor model approval | Approved — 15 December 2026 |
+| Use-case catalogue approval | Approved — 15 December 2026 |
+| UML diagram approval | Approved — 15 December 2026 |
+| Detailed use-case specifications approval | Approved — 15 December 2026 |
+| Requirements traceability review | Approved — 15 December 2026 |
 
 ## 15. Change History
 
 | Version | Date | Change |
 |---|---|---|
 | 0.1 | 15 December 2026 | Initial complete Use Case Model drafted from the requirements discovery, functional requirements, non-functional requirements and user-stories documents. Includes actor catalogue, use-case catalogue, PlantUML diagram source, detailed specifications, relationship definitions, business rules, NFR considerations and FR traceability. |
+| 1.0 | 15 December 2026 | Approved by the Project Owner. Review statuses updated to reflect approval of the actor model, use-case catalogue, UML diagram, detailed specifications and FR traceability. |
