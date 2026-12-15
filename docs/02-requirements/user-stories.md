@@ -6,7 +6,7 @@
 - **Document:** User Stories
 - **Version:** 0.1
 - **Last updated:** 15 December 2026
-- **Status:** Working draft — stories US-001 and US-002 reviewed and approved by the Project Owner; remaining stories are proposed for review.
+- **Status:** Project Owner approved baseline — all 84 user stories (US-001–US-084) approved on 15 December 2026.
 - **Source:** `docs/02-requirements/requirements-discovery.md` and `docs/02-requirements/functional-requirements.md`
 
 ## 1. Purpose
@@ -1235,14 +1235,15 @@ Any future inclusion requires separate discovery, impact analysis and approval.
 
 ## 10. Review and Approval
 
-US-001 and US-002 have been reviewed and approved by the Project Owner. The remaining stories in this version are a structured proposal derived from the functional requirements and are pending systematic review.
+All 84 user stories (US-001–US-084) in this version have been reviewed and approved by the Project Owner on 15 December 2026. This establishes the user-stories baseline for the current requirements set.
 
 The Project Owner is the final decision-maker for this project. Simulated user and operational perspectives may be used to evaluate completeness, usability, security and policy implications, but do not represent additional real-world project owners or stakeholders.
 
-Approval of a user story confirms the intended user outcome and acceptance criteria. It does not by itself confirm technical feasibility, legal compliance, implementation completion or release acceptance.
+Approval confirms the intended user outcomes and acceptance criteria. It does not by itself confirm technical feasibility, legal compliance, implementation completion or release acceptance. Changes to an approved story should be managed through the project's requirements change process and traceability records.
 
 ## 11. Change History
 
 | Version | Date | Change |
 |---|---|---|
-| 0.1 | 15 December 2026 | Created the user-stories document with 84 uniquely identified stories, acceptance criteria, priorities, functional-requirement traceability, scope constraints and review status. US-001 and US-002 recorded as approved by the Project Owner; remaining stories marked for review. |
+| 0.1 | 15 December 2026 | Created the user-stories document with 84 uniquely identified stories, acceptance criteria, priorities, functional-requirement traceability, scope constraints and review status. |
+| 0.2 | 15 December 2026 | Recorded Project Owner approval of all 84 user stories and established the user-stories baseline. |
