@@ -5,15 +5,15 @@
 - **Project:** Thuto Academy of Excellence Learning Management System (LMS)
 - **Document:** Software Requirements Specification
 - **Document ID:** THUTO-LMS-SRS-001
-- **Version:** 0.1
-- **Status:** Proposed — pending Project Owner review and approval
+- **Version:** 1.0
+- **Status:** Approved — Project Owner baseline
 - **Prepared:** 15 December 2026
 - **Owner:** Project Owner, Thuto Academy of Excellence
 - **Repository:** `Pahblo-420/thuto-academy-lms`
 - **Scope baseline:** Initial MVP
 - **Normative requirements:** FR-001–FR-101 and 62 non-functional requirements
 
-> This SRS consolidates the approved requirements decisions and the current functional and non-functional requirement catalogues into one formal specification. It is proposed for Project Owner approval. The document does not claim that legal compliance, technical feasibility, production readiness or implementation has already been demonstrated. Explicitly identified policy and technical dependencies remain open until separately resolved.
+> This SRS consolidates the approved requirements decisions and the current functional and non-functional requirement catalogues into the Project Owner-approved requirements baseline. Approval does not establish that legal compliance, technical feasibility, production readiness or implementation has already been demonstrated. Explicitly identified policy and technical dependencies remain open until separately resolved.
 
 ## 1. Introduction
 
@@ -2875,7 +2875,7 @@ The existing FR-to-US and FR-to-UC matrices provide initial traceability. Design
 
 ## 12. SRS Review and Approval
 
-**Current status:** Proposed — pending Project Owner review and approval.
+**Current status:** Approved — Project Owner baseline, version 1.0, 15 December 2026.
 
 Approval of this SRS confirms that the consolidated scope, system context, functional requirements, non-functional requirements, interfaces, business rules, assumptions, dependencies and acceptance approach accurately represent the intended MVP.
 
@@ -2883,19 +2883,20 @@ Approval does not by itself establish technical feasibility or implementation co
 
 | Review item | Status |
 |---|---|
-| Project Owner review | Pending |
-| Product scope and exclusions | Pending |
-| User classes and actor model | Pending |
-| Functional requirements FR-001–FR-101 | Pending |
-| Non-functional requirements (62 requirements) | Pending |
-| Data requirements and business rules | Pending |
-| External interface requirements | Pending |
-| Use-case and user-story traceability | Pending |
-| Verification and acceptance approach | Pending |
-| Outstanding dependencies and constraints | Pending |
+| Project Owner review | Approved — 15 December 2026 |
+| Product scope and exclusions | Approved |
+| User classes and actor model | Approved |
+| Functional requirements FR-001–FR-101 | Approved |
+| Non-functional requirements (62 requirements) | Approved |
+| Data requirements and business rules | Approved |
+| External interface requirements | Approved |
+| Use-case and user-story traceability | Approved |
+| Verification and acceptance approach | Approved as the planned approach; execution remains outstanding |
+| Outstanding dependencies and constraints | Accepted as documented; resolution remains outstanding |
 
 ## 13. Change History
 
 | Version | Date | Change |
 |---|---|---|
 | 0.1 | 15 December 2026 | Initial complete SRS drafted by consolidating the requirements discovery, 101 functional requirements, 62 non-functional requirements, 84 approved user stories and approved 45-use-case model. Includes scope, actors, operating environment, interfaces, data requirements, business rules, full requirement statements and acceptance criteria, traceability, verification approach, policy dependencies and approval record. |
+| 1.0 | 15 December 2026 | Approved by the Project Owner as the consolidated MVP requirements baseline. Approval covers the documented scope, requirements, interfaces, business rules, traceability and planned verification approach. Policy/legal resolution, technical validation, implementation and verification execution remain outstanding where identified. |
